@@ -11,3 +11,7 @@ Ability to choose which units should be included.
 Fixed some problems with mark scheme generation
 
 Patched some input problems which were discovered in testing
+
+## Update 3 (V1.1.2) - Jan 29 - 2023
+
+Fixed a bug where the program would output an error when question directory had no more questions left.
