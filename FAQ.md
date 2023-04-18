@@ -8,7 +8,7 @@ Ans) If all follows to plan, there will be a paper 2 mock generator as well.
 
 Q) What about other subjects?
 
-Ans) Yes, I plan on adding mock makers for other subjects but its more or a maybe.
+Ans) Yes, I plan on adding mock makers for other subjects but its more of a maybe.
 
 Q) Any customizations?
 
